@@ -54,15 +54,18 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 * Copy the control files from the cold backup location → Mount stage.
 * Copy the data files from the cold backup location → Open stage.
 
-* All transactions that happened after the backup was taken will be lost.
 
 ***
 
-* The database can be recovered only up to the point of the backup.
+* **All transactions that happened after the backup was taken will be lost.**
 
 ***
 
-* This is always a Complete Recovery, because the backup is fully consistent and does not require redo logs.
+* **The database can be recovered only up to the point of the backup.**
+
+***
+
+* **This is always a Complete Recovery, because the backup is fully consistent and does not require redo logs.**
 
 ***
 
