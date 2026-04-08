@@ -31,6 +31,8 @@ There are two types of backups: one is Physical Backup (OS Backup) and the other
 * Export / Import Utility – for exporting and importing tables or schema.
 * Data Pump Utility – faster and more advanced export/import tool.
 
+***
+
 **Physical backup has two types: Cold Backup (Offline Backup) and Hot Backup (Online Backup)**
 
 ***
