@@ -24,3 +24,7 @@ There are two types of backups: one is Physical Backup (OS Backup) and the other
 
 **2.** **Logical Backup (Table Backup):** Exports tables, schemas, or databases in a logical format. Slower recovery but allows selective restore.
 
+**Oracle provides different utilities to take logical backups:**
+
+* Export / Import Utility – for exporting and importing tables or schema.
+* Data Pump Utility – faster and more advanced export/import tool.
