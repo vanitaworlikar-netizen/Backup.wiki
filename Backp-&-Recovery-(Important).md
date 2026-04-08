@@ -69,4 +69,16 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 
 ***
 
+**Steps for Cold Backup:**
+
+***
+* Shut down the database using SHUTDOWN IMMEDIATE; (shu immediate)
+* Exit from SQL*Plus using EXIT;.(!)
+
+<img width="898" height="601" alt="image" src="https://github.com/user-attachments/assets/8ae53a05-5b3e-430b-b0c4-d84dbdec770d" />
+<img width="916" height="98" alt="image" src="https://github.com/user-attachments/assets/be0f620d-f3bd-4e33-bcd5-dcc45fdac5b5" />
+
+
+
+
 
