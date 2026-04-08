@@ -84,8 +84,14 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 <img width="770" height="304" alt="image" src="https://github.com/user-attachments/assets/daf7a81b-dd5c-464c-ad59-43c77cd2906b" />
 
 ***
-
-
+**If the .dbf (datafiles), .ctl (control files), and .log (redo log files) are present and successfully copied, it indicates that the cold backup has been completed successfully.**
+***
+**A cold backup cannot be verified using SQL because it is taken while the database is offline. Verification is done either through OS-level file checks or by performing a test restore.**
+***
+**Performing Cold Backup :**
+***
+* Get the location of all the files to be backed up.
+* Parameter file Location : $ORACLE_HOME/dbs
 
 
 
