@@ -1,4 +1,4 @@
-**** What is the backup ****
+**What is the backup **
 
 Backup is the process of creating a copy of database data and storing it in a secure location, so that it can be restored in case of system failure, data loss, or accidental deletion.
 
@@ -7,3 +7,4 @@ Backup is the process of creating a copy of database data and storing it in a se
 <img width="685" height="338" alt="image" src="https://github.com/user-attachments/assets/e1434099-abe8-46d1-8228-014ab3c330b0" />
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/924bfeeb-fd26-4a38-9abb-f4e7c68d0da4" />
+
