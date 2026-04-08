@@ -95,6 +95,7 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 <img width="752" height="332" alt="image" src="https://github.com/user-attachments/assets/1e3dc897-aa83-4c25-abb2-8e9cb7101c4d" />
 <img width="727" height="159" alt="image" src="https://github.com/user-attachments/assets/05682c4a-0245-4c16-be30-2b208f037114" />
 <img width="749" height="347" alt="image" src="https://github.com/user-attachments/assets/683f0e55-cbf8-4f2e-b2b0-387fd7a866e6" />
+<img width="746" height="193" alt="image" src="https://github.com/user-attachments/assets/e7009eee-c0de-4526-a158-ea7ae3e53318" />
 
 
 
