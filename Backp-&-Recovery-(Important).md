@@ -1,5 +1,5 @@
-****What is the backup ****
-***
+**What is the Backup **
+
 Backup is the process of creating a copy of database data and storing it in a secure location, so that it can be restored in case of system failure, data loss, or accidental deletion.
 
 (Eg. Backing up data is like copying your phone data to Google Drive before resetting your device, so that you can restore it later if needed.)
@@ -8,8 +8,10 @@ Backup is the process of creating a copy of database data and storing it in a se
 
 <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/924bfeeb-fd26-4a38-9abb-f4e7c68d0da4" />
 
-**Types of Backup**
 ***
+
+**Types of Backup**
+
 There are two types of backups: one is Physical Backup (OS Backup) and the other is Logical Backup (Table Backup)
 
 **1.** **Physical Backup (OS Backup) :** Copies actual database files like data files, control files, and redo logs. Fast recovery but needs more storage.
@@ -35,10 +37,7 @@ There are two types of backups: one is Physical Backup (OS Backup) and the other
 
 **Physical backup has two types: Cold Backup (Offline Backup) and Hot Backup (Online Backup)**
 
-***
 **Cold Database Backup:**
-
-***
 
 Cold Backup is nothing but taking the backup when the database is shut down.
 
@@ -51,7 +50,7 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 * Used for cold database recovery when needed.
 
 **Cold Database Recovery:**
-***
+
 * Simulate a failure where all database files are deleted.
 * Delete pfile/spfile, control files, and data files.
 * Copy the pfile/spfile from the cold backup location → No Mount stage needed.
@@ -61,19 +60,15 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 
 * **All transactions that happened after the backup was taken will be lost.**
 
-***
 
 * **The database can be recovered only up to the point of the backup.**
 
-***
 
 * **This is always a Complete Recovery, because the backup is fully consistent and does not require redo logs.**
 
-***
 
 **Steps for Cold Backup:**
 
-***
 * Shut down the database using SHUTDOWN IMMEDIATE; (shu immediate)
 * Exit from SQL*Plus using EXIT;.(!)
 
