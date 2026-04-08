@@ -57,6 +57,7 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 * Copy the pfile/spfile from the cold backup location → No Mount stage needed.
 * Copy the control files from the cold backup location → Mount stage.
 * Copy the data files from the cold backup location → Open stage.
+
 ***
 
 * **All transactions that happened after the backup was taken will be lost.**
@@ -68,34 +69,50 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 * **This is always a Complete Recovery, because the backup is fully consistent and does not require redo logs.**
 
 
+***
+
 **Steps for Cold Backup:**
 
 * Shut down the database using SHUTDOWN IMMEDIATE; (shu immediate)
 * Exit from SQL*Plus using EXIT;.(!)
 
 <img width="898" height="601" alt="image" src="https://github.com/user-attachments/assets/8ae53a05-5b3e-430b-b0c4-d84dbdec770d" />
+
 <img width="916" height="98" alt="image" src="https://github.com/user-attachments/assets/be0f620d-f3bd-4e33-bcd5-dcc45fdac5b5" />
 
 ***
+
 * copy the Files (cp -r /u01/app/oracle/oradata/PROD /home/oracle/my_backups/)
 * verify the files (ls -l /home/oracle/my_backups/PROD)
+
 <img width="770" height="304" alt="image" src="https://github.com/user-attachments/assets/daf7a81b-dd5c-464c-ad59-43c77cd2906b" />
+
 ***
+
 **If the .dbf (datafiles), .ctl (control files), and .log (redo log files) are present and successfully copied, it indicates that the cold backup has been completed successfully.**
+
 ***
+
 **A cold backup cannot be verified using SQL because it is taken while the database is offline. Verification is done either through OS-level file checks or by performing a test restore.**
+
 ***
+
 **Performing Cold Backup :**
 ***
 * Get the location of all the files to be backed up.
 * Parameter file Location : $ORACLE_HOME/dbs
+
 <img width="752" height="332" alt="image" src="https://github.com/user-attachments/assets/1e3dc897-aa83-4c25-abb2-8e9cb7101c4d" />
 <img width="727" height="159" alt="image" src="https://github.com/user-attachments/assets/05682c4a-0245-4c16-be30-2b208f037114" />
 <img width="749" height="347" alt="image" src="https://github.com/user-attachments/assets/683f0e55-cbf8-4f2e-b2b0-387fd7a866e6" />
 <img width="746" height="193" alt="image" src="https://github.com/user-attachments/assets/e7009eee-c0de-4526-a158-ea7ae3e53318" />
-***                                                                                                                                                             
+
+***
+                                                                                                                                                          
 **After shutting down the database, the parameter file (PFILE/SPFILE) is copied to the backup directory to ensure complete recovery.**
 <img width="758" height="365" alt="image" src="https://github.com/user-attachments/assets/8b14c979-d67d-448f-98b2-de0016a1ee73" />
+
 ***
+
 copy the control file and data file to backup directory
 
