@@ -34,6 +34,8 @@ There are two types of backups: one is Physical Backup (OS Backup) and the other
 ***
 **Cold Database Backup:**
 
+***
+
 Cold Backup is nothing but taking the backup when the database is shut down.
 
 * Taken when the database is shut down.
