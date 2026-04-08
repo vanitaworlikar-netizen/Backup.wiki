@@ -98,7 +98,7 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 ***
 
 **Performing Cold Backup :**
-***
+
 * Get the location of all the files to be backed up.
 * Parameter file Location : $ORACLE_HOME/dbs
 
@@ -110,6 +110,7 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 ***
                                                                                                                                                           
 **After shutting down the database, the parameter file (PFILE/SPFILE) is copied to the backup directory to ensure complete recovery.**
+
 <img width="758" height="365" alt="image" src="https://github.com/user-attachments/assets/8b14c979-d67d-448f-98b2-de0016a1ee73" />
 
 ***
