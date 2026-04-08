@@ -12,9 +12,9 @@ Backup is the process of creating a copy of database data and storing it in a se
 ***
 There are two types of backups: one is Physical Backup (OS Backup) and the other is Logical Backup (Table Backup)
 
-1. Physical Backup (OS Backup) : Copies actual database files like data files, control files, and redo logs. Fast recovery but needs more storage.
+1. **Physical Backup (OS Backup) :** Copies actual database files like data files, control files, and redo logs. Fast recovery but needs more storage.
 
-At the OS level, a physical backup includes:
+**At the OS level, a physical backup includes:**
 
 * Oracle Home – database software files
 * Data Files – user and system data
