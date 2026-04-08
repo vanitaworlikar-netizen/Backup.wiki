@@ -1,0 +1,7 @@
+** What is the backup **
+
+Backup is the process of creating a copy of database data and storing it in a secure location, so that it can be restored in case of system failure, data loss, or accidental deletion.
+
+(Eg. Backing up data is like copying your phone data to Google Drive before resetting your device, so that you can restore it later if needed.)
+
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/924bfeeb-fd26-4a38-9abb-f4e7c68d0da4" />
