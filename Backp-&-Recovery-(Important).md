@@ -1,4 +1,5 @@
-**What is the Backup **
+
+****What is the Backup****
 
 Backup is the process of creating a copy of database data and storing it in a secure location, so that it can be restored in case of system failure, data loss, or accidental deletion.
 
