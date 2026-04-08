@@ -28,3 +28,18 @@ There are two types of backups: one is Physical Backup (OS Backup) and the other
 
 * Export / Import Utility – for exporting and importing tables or schema.
 * Data Pump Utility – faster and more advanced export/import tool.
+
+**Physical backup has two types: Cold Backup (Offline Backup) and Hot Backup (Online Backup)**
+
+***
+**Cold Database Backup:**
+
+Cold Backup is nothing but taking the backup when the database is shut down.
+
+* Taken when the database is shut down.
+* Fully consistent backup – no changes occur during backup.
+* Requires downtime – users cannot access the database.
+* No need to back up redo logs or archived redo logs.
+* Performed using OS-level copy commands.
+* Rarely used in real-time production environments.
+* Used for cold database recovery when needed.
