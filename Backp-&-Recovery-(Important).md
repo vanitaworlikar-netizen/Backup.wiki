@@ -45,3 +45,25 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 * Performed using OS-level copy commands.
 * Rarely used in real-time production environments.
 * Used for cold database recovery when needed.
+
+**Cold Database Recovery:**
+***
+* Simulate a failure where all database files are deleted.
+* Delete pfile/spfile, control files, and data files.
+* Copy the pfile/spfile from the cold backup location → No Mount stage needed.
+* Copy the control files from the cold backup location → Mount stage.
+* Copy the data files from the cold backup location → Open stage.
+
+* All transactions that happened after the backup was taken will be lost.
+
+***
+
+* The database can be recovered only up to the point of the backup.
+
+***
+
+* This is always a Complete Recovery, because the backup is fully consistent and does not require redo logs.
+
+***
+
+
