@@ -78,14 +78,12 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 <img width="898" height="601" alt="image" src="https://github.com/user-attachments/assets/8ae53a05-5b3e-430b-b0c4-d84dbdec770d" />
 <img width="916" height="98" alt="image" src="https://github.com/user-attachments/assets/be0f620d-f3bd-4e33-bcd5-dcc45fdac5b5" />
 
-***
-
 * copy the Files (cp -r /u01/app/oracle/oradata/PROD /home/oracle/my_backups/)
 * verify the files (ls -l /home/oracle/my_backups/PROD)
 
 <img width="770" height="304" alt="image" src="https://github.com/user-attachments/assets/daf7a81b-dd5c-464c-ad59-43c77cd2906b" />
 
-
+***
 
 
 
