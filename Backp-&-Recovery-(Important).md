@@ -11,3 +11,5 @@ Backup is the process of creating a copy of database data and storing it in a se
 **Types of Backup**
 ***
 There are two types of backups: one is Physical Backup (OS Backup) and the other is Logical Backup (Table Backup)
+
+1. **Physical Backup (OS Backup)**
