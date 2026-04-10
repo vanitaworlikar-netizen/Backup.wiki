@@ -121,3 +121,6 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 
 <img width="762" height="498" alt="image" src="https://github.com/user-attachments/assets/3031819b-441c-493b-97ef-a08e75fd5f45" />
 
+***
+
+**Since the backup has been successfully completed, we can now start the database.**
