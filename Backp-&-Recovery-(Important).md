@@ -117,3 +117,7 @@ Cold Backup is nothing but taking the backup when the database is shut down.
 
 **Copy Control and Data Files to Backup Directory:**
 
+<img width="756" height="372" alt="image" src="https://github.com/user-attachments/assets/c481c870-e3a5-485d-b2f0-dd71af1bb59d" />
+
+<img width="762" height="498" alt="image" src="https://github.com/user-attachments/assets/3031819b-441c-493b-97ef-a08e75fd5f45" />
+
